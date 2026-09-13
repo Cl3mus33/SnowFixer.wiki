@@ -24,6 +24,7 @@ original asset — everything it generates lives in its own output mod.
 - **[Troubleshooting](Troubleshooting)** — common problems and fixes
 - **[FAQ](FAQ)**
 - **[Building from Source](Building-from-Source)**
+- [Changelog](https://github.com/Cl3mus33/SnowFixer/blob/master/CHANGELOG.md)
 
 ## Quick links
 
